@@ -4,3 +4,100 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+anyhow = "1.0.105"
+
+[[bin]]
+name = "d1p1"
+path = "src/Day1/part1.rs"
+
+[[bin]]
+name = "d1p2"
+path = "src/Day1/part2.rs"
+
+[[bin]]
+name = "d2p1"
+path = "src/Day2/part1.rs"
+
+[[bin]]
+name = "d2p2"
+path = "src/Day2/part2.rs"
+
+[[bin]]
+name = "d3p1"
+path = "src/Day3/part1.rs"
+
+[[bin]]
+name = "d3p2"
+path = "src/Day3/part2.rs"
+
+[[bin]]
+name = "d4p1"
+path = "src/Day4/part1.rs"
+
+[[bin]]
+name = "d4p2"
+path = "src/Day4/part2.rs"
+
+[[bin]]
+name = "d5p1"
+path = "src/Day5/part1.rs"
+
+[[bin]]
+name = "d5p2"
+path = "src/Day5/part2.rs"
+
+[[bin]]
+name = "d6p1"
+path = "src/Day6/part1.rs"
+
+[[bin]]
+name = "d6p2"
+path = "src/Day6/part2.rs"
+
+[[bin]]
+name = "d7p1"
+path = "src/Day7/part1.rs"
+
+[[bin]]
+name = "d7p2"
+path = "src/Day7/part2.rs"
+
+[[bin]]
+name = "d8p1"
+path = "src/Day8/part1.rs"
+
+[[bin]]
+name = "d8p2"
+path = "src/Day8/part2.rs"
+
+[[bin]]
+name = "d9p1"
+path = "src/Day9/part1.rs"
+
+[[bin]]
+name = "d9p2"
+path = "src/Day9/part2.rs"
+
+[[bin]]
+name = "d10p1"
+path = "src/Day10/part1.rs"
+
+[[bin]]
+name = "d10p2"
+path = "src/Day10/part2.rs"
+
+[[bin]]
+name = "d11p1"
+path = "src/Day11/part1.rs"
+
+[[bin]]
+name = "d11p2"
+path = "src/Day11/part2.rs"
+
+[[bin]]
+name = "d12p1"
+path = "src/Day12/part1.rs"
+
+[[bin]]
+name = "d12p2"
+path = "src/Day12/part2.rs"

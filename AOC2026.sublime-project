@@ -1,0 +1,16 @@
+{
+	"folders":
+	[
+		{
+			"path": "."
+		}
+	],
+	"build_systems": [
+		{
+			"name": "Run AOC",
+			"selector": "source.rust",
+			"cmd": ["python", "run_aoc.py", "$file"],
+			"working_dir": "$project_path",
+		}
+	]
+}
