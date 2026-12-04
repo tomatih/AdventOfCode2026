@@ -45,14 +45,35 @@ fn main() -> Result<()> {
                         if i == sequence.len() {
                             sequence.push(new_char);
                         } else {
-                            // AAAA - wrong
                             // reset to the whole given sequence being input
-                            for j in sequence.len()..i + 1 {
-                                sequence =
-                                    line.chars().take(j).map(|c| character_decode(c)).collect();
+                            for attempt_len in sequence.len()..=i + 1 {
+                                sequence = line
+                                    .chars()
+                                    .take(attempt_len)
+                                    .map(|c| character_decode(c))
+                                    .collect();
 
-                                //verify
-                                for k in 0..i {}
+                                //verify if shorter expansion can be used
+                                let mut ok = true;
+                                for k in 0..=i {
+                                    let seq_k = k % sequence.iter().len();
+                                    let s_item = sequence[seq_k];
+                                    let l_item = character_decode(line.chars().nth(k).unwrap());
+
+                                    // if line item is wildcard can't invalidate
+                                    if let Some(l_item_v) = l_item {
+                                        if let Some(s_item_v) = s_item {
+                                            if s_item_v != l_item_v {
+                                                ok = false;
+                                            }
+                                        } else {
+                                            sequence[seq_k] = l_item;
+                                        }
+                                    }
+                                }
+                                if ok {
+                                    break;
+                                }
                             }
                         }
                     }
@@ -64,18 +85,9 @@ fn main() -> Result<()> {
                 }
             }
         }
-
-        println!("{:10} => {} {:?}", line, sequence.len(), sequence);
         instruction_counter += sequence.len();
     }
 
     println!("Total instructions: {}", instruction_counter);
     Ok(())
 }
-
-// 3 - yes
-// 2 - yes
-// 5 - borked
-// 4 - yes
-// 1 - yes
-// 1 - yes
